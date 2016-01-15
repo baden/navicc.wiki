@@ -22,6 +22,11 @@ KERL_CONFIGURE_OPTIONS=--enable-hipe ./kerl build 18.2 18.2_hipe
 mkdir -p ~/.kerl/installs/18.2_hipe && ./kerl install 18.2_hipe ~/.kerl/installs/18.2_hipe
 ```
 
+или даже больше - создать ~/.kerlrc:
+
+```
+KERL_CONFIGURE_OPTIONS="--enable-hipe --enable-smp-support --enable-threads --enable-kernel-poll"
+```
 Активировать нужную версию можно вызвав:
 
 ```
