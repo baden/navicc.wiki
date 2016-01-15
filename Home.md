@@ -6,6 +6,7 @@ Welcome to the navicc wiki!
 [инструкция](https://github.com/yrashk/kerl) 
 
 ```
+sudo apt-get -y update && sudo apt-get install -y git build-essential libncurses5-dev openssl libssl-dev curl m4 vim openssh-server
 curl -O https://raw.githubusercontent.com/yrashk/kerl/master/kerl && chmod a+x kerl
 ./kerl update releases
 ./kerl build 18.2 18.2
