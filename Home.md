@@ -51,3 +51,10 @@ echo ". ~/.kerl/installs/18.1/activate" >> ~/.bashrc
 ```
 ssh baden@het.navi.cc mkdir -p ~/.kerl/installs/17.5 && ./kerl deploy baden@het.navi.cc /home/baden/.kerl/installs/17.5
 ```
+
+## Заметка по rebar3.
+
+Ситуация с rebar весьма печальная. Медленная скорость работы, разное поведение в зависимости от версии. Стоит присмотреться к rebar3.
+
+* [Одно из описаний старта](https://github.com/joedevivo/queen/tree/e8afaa0ba077e4a89a11e673fc85661026fcdf1d)
+* [Пакетный менеджер hex.pm] (https://hex.pm/) вроде как встроен в rebar.
